@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Digito_Verificador/1.0.0": {
+        "runtime": {
+          "Digito_Verificador.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Digito_Verificador/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\bin\Debug\net8.0\Digito_Verificador.exe
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\bin\Debug\net8.0\Digito_Verificador.deps.json
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\bin\Debug\net8.0\Digito_Verificador.runtimeconfig.json
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\bin\Debug\net8.0\Digito_Verificador.dll
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\bin\Debug\net8.0\Digito_Verificador.pdb
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\obj\Debug\net8.0\Digito_Verificador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\obj\Debug\net8.0\Digito_Verificador.AssemblyInfoInputs.cache
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\obj\Debug\net8.0\Digito_Verificador.AssemblyInfo.cs
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\obj\Debug\net8.0\Digito_Verificador.csproj.CoreCompileInputs.cache
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\obj\Debug\net8.0\Digito_Verificador.dll
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\obj\Debug\net8.0\refint\Digito_Verificador.dll
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\obj\Debug\net8.0\Digito_Verificador.pdb
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\obj\Debug\net8.0\Digito_Verificador.genruntimeconfig.cache
+C:\Users\laboratorio_BV\source\repos\Digito_Verificador\Digito_Verificador\obj\Debug\net8.0\ref\Digito_Verificador.dll
